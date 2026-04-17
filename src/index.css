@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --color-primary-50: #FDF2F8;
+  --color-primary-100: #FCE7F3;
+  --color-primary-200: #FBCFE8;
+  --color-primary-300: #F9A8D4;
+  --color-primary-400: #F472B6;
+  --color-primary-500: #EC4899;
+  --color-stone-100: #F5F5F4;
+  --color-stone-700: #44403C;
+  --color-stone-900: #1C1917;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-primary-50 text-stone-700 antialiased;
+  }
+}
+
+.glow-gradient {
+  background: radial-gradient(circle at top right, rgba(244, 114, 182, 0.15) 0%, transparent 60%),
+              radial-gradient(circle at bottom left, rgba(249, 168, 212, 0.1) 0%, transparent 50%);
+}
+
+.premium-card {
+  @apply bg-white/80 backdrop-blur-sm border border-primary-100 rounded-3xl transition-all duration-300;
+}
+
+.premium-card:hover {
+  @apply shadow-2xl shadow-primary-200/20 -translate-y-1;
+}
+
+.btn-premium {
+  @apply px-8 py-3 bg-stone-900 text-white rounded-full font-medium transition-all duration-300 hover:bg-stone-800 hover:shadow-lg disabled:opacity-50;
+}
+
+.btn-outline {
+  @apply px-8 py-3 border border-stone-900 text-stone-900 rounded-full font-medium transition-all duration-300 hover:bg-stone-50;
+}
+
+.page-transition {
+  @apply min-h-screen pt-24 pb-12;
+}
+
